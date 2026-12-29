@@ -1,5 +1,7 @@
 # Requisitos — project-llm-failure-classifier
 
+> 🇬🇧 English version: [`requirements.md`](requirements.md)
+
 Documento vivo. Cada seção nasce de uma fase de estudo de engenharia de requisitos e é escrita antes do código que depende dela. Seções ainda não escritas aparecem como pendentes.
 
 ## 1. Problema e escopo
